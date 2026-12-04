@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:04:43.096742+00:00",
+  "generated_at": "2026-12-04T10:32:25.599558+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
@@ -73,12 +73,7 @@
       },
       {
         "ticker": "SNDK",
-        "price": 101.12,
-        "rsi": 44.73,
-        "ma": 103.52,
-        "above_ma": false,
-        "buy_signal": false,
-        "rsi_oversold": false
+        "error": "no_data_this_run"
       },
       {
         "ticker": "WDC",
