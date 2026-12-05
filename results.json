@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:14:34.534269+00:00",
+  "generated_at": "2026-12-05T02:47:04.620916+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
@@ -83,8 +83,8 @@
       {
         "ticker": "WDC",
         "price": 315.64,
-        "rsi": 49.44,
-        "ma": 305.67,
+        "rsi": 49.48,
+        "ma": 305.51,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -438,8 +438,8 @@
       {
         "ticker": "TT",
         "price": 422.35,
-        "rsi": 51.08,
-        "ma": 436.18,
+        "rsi": 51.57,
+        "ma": 435.12,
         "above_ma": false,
         "buy_signal": false,
         "rsi_oversold": false
@@ -447,11 +447,11 @@
       {
         "ticker": "BAC",
         "price": 46.8,
-        "rsi": 31.92,
-        "ma": 52.68,
+        "rsi": 33.24,
+        "ma": 52.33,
         "above_ma": false,
         "buy_signal": false,
-        "rsi_oversold": true
+        "rsi_oversold": false
       },
       {
         "ticker": "LITE",
