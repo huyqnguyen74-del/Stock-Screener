@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:53:36.425035+00:00",
+  "generated_at": "2026-12-08T06:59:52.810774+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
@@ -15,8 +15,8 @@
       },
       {
         "ticker": "IFNNY",
-        "price": 49.4,
-        "rsi": 42.09,
+        "price": 49.49,
+        "rsi": 42.25,
         "ma": 55.6,
         "above_ma": false,
         "buy_signal": false,
