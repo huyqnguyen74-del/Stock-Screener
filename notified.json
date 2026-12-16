@@ -1,4 +1,11 @@
 {
   "date": "2026-12-16",
-  "tickers": []
+  "tickers": [
+    "AAPL",
+    "DGRO",
+    "KIE",
+    "LIN",
+    "VDE",
+    "XLE"
+  ]
 }

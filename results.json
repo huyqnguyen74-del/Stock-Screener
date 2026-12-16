@@ -1,28 +1,53 @@
 {
-  "generated_at": "2026-12-16T09:27:15.833582+00:00",
+  "generated_at": "2026-12-16T22:16:56.407520+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
     "Top Semi Stock": [
       {
         "ticker": "APP",
-        "error": "no_data_this_run"
+        "price": 448.21,
+        "rsi": 64.65,
+        "ma": 469.96,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "IFNNY",
-        "error": "no_data_this_run"
+        "price": 49.74,
+        "rsi": 46.19,
+        "ma": 55.74,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "BE",
-        "error": "no_data_this_run"
+        "price": 192.02,
+        "rsi": 49.97,
+        "ma": 172.9,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "JBL",
-        "error": "no_data_this_run"
+        "price": 287.42,
+        "rsi": 65.31,
+        "ma": 270.9,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "IBM",
-        "error": "no_data_this_run"
+        "price": 267.77,
+        "rsi": 57.19,
+        "ma": 255.42,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "DRAM",
@@ -30,103 +55,228 @@
       },
       {
         "ticker": "TSM",
-        "error": "no_data_this_run"
+        "price": 333.4,
+        "rsi": 42.52,
+        "ma": 352.79,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "META",
-        "error": "no_data_this_run"
+        "price": 677.91,
+        "rsi": 58.63,
+        "ma": 653.02,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SNDK",
-        "error": "no_data_this_run"
+        "price": 92.01,
+        "rsi": 44.58,
+        "ma": 105.7,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "WDC",
-        "error": "no_data_this_run"
+        "price": 347.8,
+        "rsi": 58.07,
+        "ma": 311.06,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "EME",
-        "error": "no_data_this_run"
+        "price": 653.24,
+        "rsi": 49.21,
+        "ma": 720.85,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "EMR",
-        "error": "no_data_this_run"
+        "price": 156.92,
+        "rsi": 46.18,
+        "ma": 142.51,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MU",
-        "error": "no_data_this_run"
+        "price": 801.79,
+        "rsi": 55.72,
+        "ma": 560.25,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AVGO",
-        "error": "no_data_this_run"
+        "price": 360.68,
+        "rsi": 60.13,
+        "ma": 353.85,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AMD",
-        "error": "no_data_this_run"
+        "price": 454.45,
+        "rsi": 49.62,
+        "ma": 344.81,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VRT",
-        "error": "no_data_this_run"
+        "price": 181.13,
+        "rsi": 46.9,
+        "ma": 225.28,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MSFT",
-        "error": "no_data_this_run"
+        "price": 422.29,
+        "rsi": 27.83,
+        "ma": 462.03,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "GOOGL",
-        "error": "no_data_this_run"
+        "price": 266.0,
+        "rsi": 37.24,
+        "ma": 308.76,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AAPL",
-        "error": "no_data_this_run"
+        "price": 326.57,
+        "rsi": 32.43,
+        "ma": 286.21,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "INTC",
-        "error": "no_data_this_run"
+        "price": 53.65,
+        "rsi": 41.23,
+        "ma": 66.06,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "NVDA",
-        "error": "no_data_this_run"
+        "price": 123.28,
+        "rsi": 33.02,
+        "ma": 191.96,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AMZN",
-        "error": "no_data_this_run"
+        "price": 250.29,
+        "rsi": 45.05,
+        "ma": 239.79,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "NOC",
-        "error": "no_data_this_run"
+        "price": 544.36,
+        "rsi": 43.41,
+        "ma": 577.64,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ARM",
-        "error": "no_data_this_run"
+        "price": 170.79,
+        "rsi": 48.57,
+        "ma": 194.44,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "NBIS",
-        "error": "no_data_this_run"
+        "price": 93.4,
+        "rsi": 43.05,
+        "ma": 142.75,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CLS",
-        "error": "no_data_this_run"
+        "price": 230.11,
+        "rsi": 52.82,
+        "ma": 301.09,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CRDO",
-        "error": "no_data_this_run"
+        "price": 92.63,
+        "rsi": 39.43,
+        "ma": 162.93,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MRVL",
-        "error": "no_data_this_run"
+        "price": 159.15,
+        "rsi": 50.8,
+        "ma": 145.95,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ANET",
-        "error": "no_data_this_run"
+        "price": 204.11,
+        "rsi": 59.26,
+        "ma": 157.5,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ETN",
-        "error": "no_data_this_run"
+        "price": 315.24,
+        "rsi": 40.8,
+        "ma": 374.42,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "LRCX",
-        "error": "no_data_this_run"
+        "price": 184.87,
+        "rsi": 43.0,
+        "ma": 227.85,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CBRS",
@@ -134,131 +284,291 @@
       },
       {
         "ticker": "AMKR",
-        "error": "no_data_this_run"
+        "price": 30.98,
+        "rsi": 43.42,
+        "ma": 46.55,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "LMT",
-        "error": "no_data_this_run"
+        "price": 578.3,
+        "rsi": 41.51,
+        "ma": 529.35,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "COHR",
-        "error": "no_data_this_run"
+        "price": 258.98,
+        "rsi": 56.83,
+        "ma": 235.22,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TER",
-        "error": "no_data_this_run"
+        "price": 237.69,
+        "rsi": 49.03,
+        "ma": 272.79,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "GLW",
-        "error": "no_data_this_run"
+        "price": 105.59,
+        "rsi": 46.0,
+        "ma": 125.32,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AMAT",
-        "error": "no_data_this_run"
+        "price": 304.9,
+        "rsi": 42.51,
+        "ma": 357.74,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TSLA",
-        "error": "no_data_this_run"
+        "price": 363.56,
+        "rsi": 44.5,
+        "ma": 393.79,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "COST",
-        "error": "no_data_this_run"
+        "price": 1013.51,
+        "rsi": 36.78,
+        "ma": 936.47,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CAT",
-        "error": "no_data_this_run"
+        "price": 544.63,
+        "rsi": 41.31,
+        "ma": 684.5,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "UNH",
-        "error": "no_data_this_run"
+        "price": 338.88,
+        "rsi": 35.61,
+        "ma": 344.16,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ENTG",
-        "error": "no_data_this_run"
+        "price": 151.25,
+        "rsi": 53.32,
+        "ma": 121.05,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "DH",
-        "error": "no_data_this_run"
+        "price": 1.39,
+        "rsi": 51.56,
+        "ma": 1.82,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TXN",
-        "error": "no_data_this_run"
+        "price": 273.26,
+        "rsi": 47.29,
+        "ma": 231.92,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CRWD",
-        "error": "no_data_this_run"
+        "price": 235.13,
+        "rsi": 49.12,
+        "ma": 157.37,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SCHW",
-        "error": "no_data_this_run"
+        "price": 89.52,
+        "rsi": 42.05,
+        "ma": 95.5,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ABT",
-        "error": "no_data_this_run"
+        "price": 104.79,
+        "rsi": 49.0,
+        "ma": 109.51,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "BA",
-        "error": "no_data_this_run"
+        "price": 150.52,
+        "rsi": 29.56,
+        "ma": 211.77,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "TT",
-        "error": "no_data_this_run"
+        "price": 389.86,
+        "rsi": 39.41,
+        "ma": 433.95,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "BAC",
-        "error": "no_data_this_run"
+        "price": 44.78,
+        "rsi": 29.02,
+        "ma": 52.31,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "LITE",
-        "error": "no_data_this_run"
+        "price": 630.44,
+        "rsi": 53.75,
+        "ma": 583.87,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ALAB",
-        "error": "no_data_this_run"
+        "price": 207.41,
+        "rsi": 49.44,
+        "ma": 224.1,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "LIN",
-        "error": "no_data_this_run"
+        "price": 487.91,
+        "rsi": 32.93,
+        "ma": 474.9,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "HON",
-        "error": "no_data_this_run"
+        "price": 215.94,
+        "rsi": 39.99,
+        "ma": 220.31,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "XYZ",
-        "error": "no_data_this_run"
+        "price": 72.76,
+        "rsi": 40.58,
+        "ma": 71.98,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VST",
-        "error": "no_data_this_run"
+        "price": 130.27,
+        "rsi": 49.79,
+        "ma": 162.27,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "HOOD",
-        "error": "no_data_this_run"
+        "price": 64.6,
+        "rsi": 37.02,
+        "ma": 100.92,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ADI",
-        "error": "no_data_this_run"
+        "price": 339.24,
+        "rsi": 45.45,
+        "ma": 327.53,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CDNS",
-        "error": "no_data_this_run"
+        "price": 307.23,
+        "rsi": 49.76,
+        "ma": 328.83,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "COPX",
-        "error": "no_data_this_run"
+        "price": 58.8,
+        "rsi": 35.95,
+        "ma": 73.14,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "RTX",
-        "error": "no_data_this_run"
+        "price": 196.61,
+        "rsi": 44.42,
+        "ma": 184.8,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CSCO",
-        "error": "no_data_this_run"
+        "price": 120.15,
+        "rsi": 67.79,
+        "ma": 90.65,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "NXPI",
-        "error": "no_data_this_run"
+        "price": 252.66,
+        "rsi": 49.83,
+        "ma": 235.25,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       }
     ],
     "Tier 2 Semi Stock": [
@@ -268,47 +578,102 @@
       },
       {
         "ticker": "CCJ",
-        "error": "no_data_this_run"
+        "price": 64.29,
+        "rsi": 43.16,
+        "ma": 94.64,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TXT",
-        "error": "no_data_this_run"
+        "price": 76.49,
+        "rsi": 33.54,
+        "ma": 85.99,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "A",
-        "error": "no_data_this_run"
+        "price": 183.41,
+        "rsi": 56.9,
+        "ma": 139.08,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "AA",
-        "error": "no_data_this_run"
+        "price": 33.83,
+        "rsi": 37.71,
+        "ma": 48.47,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SCCO",
-        "error": "no_data_this_run"
+        "price": 133.9,
+        "rsi": 32.83,
+        "ma": 158.36,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "EXE",
-        "error": "no_data_this_run"
+        "price": 80.2,
+        "rsi": 34.02,
+        "ma": 96.9,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "PLTR",
-        "error": "no_data_this_run"
+        "price": 182.96,
+        "rsi": 55.56,
+        "ma": 162.68,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MCD",
-        "error": "no_data_this_run"
+        "price": 279.0,
+        "rsi": 53.5,
+        "ma": 284.53,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "HUT",
-        "error": "no_data_this_run"
+        "price": 57.2,
+        "rsi": 48.39,
+        "ma": 65.33,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "KLAC",
-        "error": "no_data_this_run"
+        "price": 140.91,
+        "rsi": 47.58,
+        "ma": 153.73,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SMTC",
-        "error": "no_data_this_run"
+        "price": 115.51,
+        "rsi": 53.83,
+        "ma": 103.36,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SPCX",
@@ -316,121 +681,266 @@
       },
       {
         "ticker": "SMCI",
-        "error": "no_data_this_run"
+        "price": 23.04,
+        "rsi": 43.44,
+        "ma": 35.22,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TJX",
-        "error": "no_data_this_run"
+        "price": 139.82,
+        "rsi": 53.15,
+        "ma": 146.22,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VZ",
-        "error": "no_data_this_run"
+        "price": 47.83,
+        "rsi": 54.69,
+        "ma": 43.38,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "QCOM",
-        "error": "no_data_this_run"
+        "price": 157.21,
+        "rsi": 46.81,
+        "ma": 165.43,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CRWV",
-        "error": "no_data_this_run"
+        "price": 47.16,
+        "rsi": 48.55,
+        "ma": 91.4,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "STM",
-        "error": "no_data_this_run"
+        "price": 43.84,
+        "rsi": 52.67,
+        "ma": 41.15,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "COIN",
-        "error": "no_data_this_run"
+        "price": 86.57,
+        "rsi": 31.46,
+        "ma": 214.22,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "PENG",
-        "error": "no_data_this_run"
+        "price": 37.95,
+        "rsi": 42.69,
+        "ma": 36.65,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "CEG",
-        "error": "no_data_this_run"
+        "price": 252.0,
+        "rsi": 51.45,
+        "ma": 298.78,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SHOP",
-        "error": "no_data_this_run"
+        "price": 168.26,
+        "rsi": 64.73,
+        "ma": 139.49,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "NOK",
-        "error": "no_data_this_run"
+        "price": 7.69,
+        "rsi": 46.6,
+        "ma": 8.47,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "JPM",
-        "error": "no_data_this_run"
+        "price": 292.01,
+        "rsi": 26.0,
+        "ma": 314.03,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "NFLX",
-        "error": "no_data_this_run"
+        "price": 59.6,
+        "rsi": 45.52,
+        "ma": 89.8,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "USAR",
-        "error": "no_data_this_run"
+        "price": 4.46,
+        "rsi": 29.15,
+        "ma": 17.33,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "IREN",
-        "error": "no_data_this_run"
+        "price": 12.29,
+        "rsi": 36.27,
+        "ma": 40.98,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "APLD",
-        "error": "no_data_this_run"
+        "price": 11.0,
+        "rsi": 37.16,
+        "ma": 27.47,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "RKLB",
-        "error": "no_data_this_run"
+        "price": 53.79,
+        "rsi": 46.51,
+        "ma": 69.25,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "LOW",
-        "error": "no_data_this_run"
+        "price": 215.51,
+        "rsi": 38.57,
+        "ma": 229.73,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "GFS",
-        "error": "no_data_this_run"
+        "price": 37.59,
+        "rsi": 46.56,
+        "ma": 46.8,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       }
     ],
     "ETFs": [
       {
         "ticker": "QQQM",
-        "error": "no_data_this_run"
+        "price": 263.01,
+        "rsi": 43.96,
+        "ma": 267.32,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SOXL",
-        "error": "no_data_this_run"
+        "price": 35.96,
+        "rsi": 42.66,
+        "ma": 87.7,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SPMO",
-        "error": "no_data_this_run"
+        "price": 123.72,
+        "rsi": 44.49,
+        "ma": 130.04,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MGK",
-        "error": "no_data_this_run"
+        "price": 79.08,
+        "rsi": 40.52,
+        "ma": 83.29,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SOXX",
-        "error": "no_data_this_run"
+        "price": 136.84,
+        "rsi": 48.18,
+        "ma": 134.64,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "IWB",
-        "error": "no_data_this_run"
+        "price": 380.89,
+        "rsi": 36.41,
+        "ma": 384.21,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "KIE",
-        "error": "no_data_this_run"
+        "price": 59.54,
+        "rsi": 27.07,
+        "ma": 59.2,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "VDE",
-        "error": "no_data_this_run"
+        "price": 157.43,
+        "rsi": 26.89,
+        "ma": 150.51,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "SCHD",
-        "error": "no_data_this_run"
+        "price": 33.17,
+        "rsi": 33.03,
+        "ma": 30.12,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VHT",
-        "error": "no_data_this_run"
+        "price": 327.2,
+        "rsi": 38.22,
+        "ma": 289.03,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "LYTE",
@@ -438,99 +948,219 @@
       },
       {
         "ticker": "USD",
-        "error": "no_data_this_run"
+        "price": 38.6,
+        "rsi": 41.31,
+        "ma": 66.0,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SPYM",
-        "error": "no_data_this_run"
+        "price": 81.6,
+        "rsi": 35.89,
+        "ma": 82.47,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VFH",
-        "error": "no_data_this_run"
+        "price": 127.18,
+        "rsi": 28.45,
+        "ma": 130.24,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "SLV",
-        "error": "no_data_this_run"
+        "price": 38.25,
+        "rsi": 39.03,
+        "ma": 56.27,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "IBB",
-        "error": "no_data_this_run"
+        "price": 217.78,
+        "rsi": 50.48,
+        "ma": 177.06,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SMH",
-        "error": "no_data_this_run"
+        "price": 432.29,
+        "rsi": 45.4,
+        "ma": 450.77,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MAGS",
-        "error": "no_data_this_run"
+        "price": 62.11,
+        "rsi": 36.61,
+        "ma": 65.3,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "XLK",
-        "error": "no_data_this_run"
+        "price": 156.54,
+        "rsi": 43.56,
+        "ma": 158.73,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "ISPY",
-        "error": "no_data_this_run"
+        "price": 43.12,
+        "rsi": 35.65,
+        "ma": 44.34,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "QQQI",
-        "error": "no_data_this_run"
+        "price": 47.52,
+        "rsi": 42.12,
+        "ma": 48.95,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "XLE",
-        "error": "no_data_this_run"
+        "price": 57.19,
+        "rsi": 28.8,
+        "ma": 53.45,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "XBI",
-        "error": "no_data_this_run"
+        "price": 156.5,
+        "rsi": 50.67,
+        "ma": 130.83,
+        "above_ma": true,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "FAS",
-        "error": "no_data_this_run"
+        "price": 132.66,
+        "rsi": 31.14,
+        "ma": 152.26,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "IBIT",
-        "error": "no_data_this_run"
+        "price": 24.76,
+        "rsi": 21.02,
+        "ma": 46.95,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": true
       },
       {
         "ticker": "SPXL",
-        "error": "no_data_this_run"
+        "price": 192.61,
+        "rsi": 34.11,
+        "ma": 227.28,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "TQQQ",
-        "error": "no_data_this_run"
+        "price": 45.45,
+        "rsi": 41.7,
+        "ma": 59.15,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "GDX",
-        "error": "no_data_this_run"
+        "price": 75.78,
+        "rsi": 43.24,
+        "ma": 83.88,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "QQQ",
-        "error": "no_data_this_run"
+        "price": 638.94,
+        "rsi": 44.12,
+        "ma": 649.32,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "SPY",
-        "error": "no_data_this_run"
+        "price": 696.15,
+        "rsi": 36.12,
+        "ma": 703.62,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "MTUM",
-        "error": "no_data_this_run"
+        "price": 64.29,
+        "rsi": 45.64,
+        "ma": 67.99,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "IWM",
-        "error": "no_data_this_run"
+        "price": 258.54,
+        "rsi": 36.58,
+        "ma": 263.09,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "DGRO",
-        "error": "no_data_this_run"
+        "price": 75.72,
+        "rsi": 32.4,
+        "ma": 71.92,
+        "above_ma": true,
+        "buy_signal": true,
+        "rsi_oversold": true
       },
       {
         "ticker": "VIS",
-        "error": "no_data_this_run"
+        "price": 307.27,
+        "rsi": 40.46,
+        "ma": 318.61,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       },
       {
         "ticker": "VGT",
-        "error": "no_data_this_run"
+        "price": 101.71,
+        "rsi": 42.09,
+        "ma": 103.21,
+        "above_ma": false,
+        "buy_signal": false,
+        "rsi_oversold": false
       }
     ]
   }
