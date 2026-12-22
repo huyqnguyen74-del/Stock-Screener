@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:17:40.995914+00:00",
+  "generated_at": "2026-12-22T02:34:41.606637+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
@@ -119,8 +119,8 @@
       {
         "ticker": "AVGO",
         "price": 399.79,
-        "rsi": 69.35,
-        "ma": 354.7,
+        "rsi": 69.5,
+        "ma": 354.04,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -855,8 +855,8 @@
       {
         "ticker": "QQQM",
         "price": 279.21,
-        "rsi": 56.27,
-        "ma": 267.71,
+        "rsi": 56.6,
+        "ma": 267.24,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -873,8 +873,8 @@
       {
         "ticker": "SPMO",
         "price": 129.62,
-        "rsi": 53.48,
-        "ma": 130.17,
+        "rsi": 53.88,
+        "ma": 129.9,
         "above_ma": false,
         "buy_signal": false,
         "rsi_oversold": false
@@ -909,8 +909,8 @@
       {
         "ticker": "KIE",
         "price": 60.86,
-        "rsi": 37.91,
-        "ma": 59.24,
+        "rsi": 40.27,
+        "ma": 58.94,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -994,8 +994,8 @@
       {
         "ticker": "SMH",
         "price": 465.93,
-        "rsi": 52.68,
-        "ma": 452.29,
+        "rsi": 52.98,
+        "ma": 451.1,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -1012,8 +1012,8 @@
       {
         "ticker": "XLK",
         "price": 168.59,
-        "rsi": 55.31,
-        "ma": 159.04,
+        "rsi": 55.54,
+        "ma": 158.8,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -1039,8 +1039,8 @@
       {
         "ticker": "XLE",
         "price": 60.55,
-        "rsi": 46.84,
-        "ma": 53.59,
+        "rsi": 48.56,
+        "ma": 53.24,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
@@ -1093,8 +1093,8 @@
       {
         "ticker": "GDX",
         "price": 76.47,
-        "rsi": 44.79,
-        "ma": 84.1,
+        "rsi": 46.34,
+        "ma": 83.22,
         "above_ma": false,
         "buy_signal": false,
         "rsi_oversold": false
@@ -1102,8 +1102,8 @@
       {
         "ticker": "QQQ",
         "price": 677.99,
-        "rsi": 56.19,
-        "ma": 650.27,
+        "rsi": 56.52,
+        "ma": 649.14,
         "above_ma": true,
         "buy_signal": false,
         "rsi_oversold": false
