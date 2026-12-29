@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:26:20.723369+00:00",
+  "generated_at": "2026-12-29T21:39:18.178076+00:00",
   "rsi_threshold": 33,
   "ma_period": 350,
   "categories": {
@@ -1074,8 +1074,8 @@
       },
       {
         "ticker": "SPXL",
-        "price": 227.86,
-        "rsi": 52.66,
+        "price": 227.93,
+        "rsi": 52.7,
         "ma": 228.46,
         "above_ma": false,
         "buy_signal": false,
